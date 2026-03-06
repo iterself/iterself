@@ -13,26 +13,25 @@
   </a>
 </div>
 
-<h4 align="left">Vamos nos conectar</h4>
-
 <br clear="both">
 <p align="left"><em>"Todo especialista já foi um dia iniciante."</em></p>
 
-<img align="right" height="170" src="https://media.tenor.com/EbqrdobATpAAAAAi/gengar.gif"  />
+<img align="right" height="150" src="https://media.tenor.com/EbqrdobATpAAAAAi/gengar.gif" />
 
 <h3 align="left">Linguagens e Ferramentas</h3>
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=py" height="40" alt="python logo"  />
+  <img src="https://skillicons.dev/icons?i=py" height="40" alt="python logo" />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=css" height="40" alt="css logo"  />
+  <img src="https://skillicons.dev/icons?i=css" height="40" alt="css logo" />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=html" height="40" alt="html5 logo"  />
+  <img src="https://skillicons.dev/icons?i=html" height="40" alt="html5 logo" />
 </div>
 
 <h3 align="left">Status</h3>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=iterself&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="250" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=iterself&locale=pt-br&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dark&hide_border=false&order=2" height="150" alt="languages graph"  />
+  <img src="https://github-readme-stats.vercel.app/api?username=iterself&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="250" alt="stats graph" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=iterself&locale=pt-br&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dark&hide_border=false&order=2" height="150" alt="languages graph" />
 </div>
+
